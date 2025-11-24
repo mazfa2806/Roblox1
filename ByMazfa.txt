@@ -128,7 +128,7 @@ FlyTab:CreateToggle({
 -- Teleport Tab
 -- =========================
 TeleportTab:CreateButton({
-    Name = "Teleport ke Spawn Baru",
+    Name = "Teleport ke Spawn New",
     Callback = function()
         local player = game.Players.LocalPlayer
         local char = player.Character or player.CharacterAdded:Wait()
